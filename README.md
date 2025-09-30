@@ -18,6 +18,3 @@ This project demonstrates basic GUI development in Java, including the use of bu
 - **Java**
 - **Swing (JFrame, JButton, JTextField, JList, JScrollPane)**
 
----
-
-##  Project Structure
